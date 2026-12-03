@@ -14,3 +14,4 @@ If you have any questions, technical issues, or business inquiries regarding our
 
 ---
 © 2026 IE Sokolova Marina. [Website Privacy Policy](privacy) | [Terms of Use](terms)
+ 
