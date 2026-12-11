@@ -21,7 +21,7 @@ A los efectos de esta Política de Privacidad:
 - **Afiliada** significa una entidad que controla, es controlada por o está bajo control común con una parte, donde "control" significa la propiedad del 50% o más de las acciones, participaciones de capital u otros valores con derecho a voto para la elección de directores u otra autoridad de gestión.
 - **Aplicación** se refiere a Quirkulate, el programa de software proporcionado por la Compañía.
 - **Compañía** (referida como "la Compañía", "Nosotros", "Nos" o "Nuestro" en esta Política de Privacidad) se refiere a IE Sokolova Marina.
-- **País/Estado** se refiere a: Armenia. El Servicio se distribuye globalmente, excluyendo el territorio de la Federación Rusa.
+- **País/Estado** se refiere a: Armenia. El Servicio se distribuye globalmente.
 - **Dispositivo** significa cualquier dispositivo que pueda acceder al Servicio, como una computadora, un teléfono celular o una tableta digital.
 - **Datos Personales** (o "Información Personal") es cualquier información que se relacione con un individuo identificado o identificable. Utilizamos "Datos Personales" e "Información Personal" indistintamente a menos que una ley utilice un término específico.
 - **Servicio** se refiere a la Aplicación.
@@ -99,7 +99,7 @@ Dado que la Aplicación funciona sin registro de usuarios, la Empresa no almacen
 
 Dado que la Aplicación funciona estrictamente sin registro de usuario, la Compañía no transfiere ni almacena archivos personales en servidores externos.
 
-**Transferencias Internacionales a través de SDK de Terceros:** La información técnica y anónima del dispositivo (como identificadores publicitarios y direcciones IP) puede ser transferida a — y procesada en — servidores ubicados fuera de su país, incluidos los Estados Unidos y los estados miembros de la Unión Europea (para redes globales de publicidad y monetización). Estas transferencias internacionales de datos son realizadas por proveedores externos bajo sus propios marcos de privacidad y salvaguardas de cumplimiento (como las Cláusulas Contractuales Tipo aprobadas por la Comisión Europea). La Aplicación no opera intencionalmente en, ni se dirige a, ni localiza datos para la Federación Rusa.
+**Transferencias Internacionales a través de SDK de Terceros:** La información técnica y anónima del dispositivo (como identificadores publicitarios y direcciones IP) puede ser transferida a — y procesada en — servidores ubicados fuera de su país, incluidos los Estados Unidos y los estados miembros de la Unión Europea (para redes globales de publicidad y monetización). Estas transferencias internacionales de datos son realizadas por proveedores externos bajo sus propios marcos de privacidad y salvaguardas de cumplimiento (como las Cláusulas Contractuales Tipo aprobadas por la Comisión Europea). 
 
 **Eliminación de Sus Datos (Sus Derechos)**
 
