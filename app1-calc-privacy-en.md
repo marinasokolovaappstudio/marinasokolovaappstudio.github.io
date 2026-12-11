@@ -22,7 +22,7 @@ For the purposes of this Privacy Policy:
 - **Affiliate** means an entity that controls, is controlled by, or is under common control with a party, where "control" means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority.
 - **Application** refers to Quirkulate : Brain Rot Math, the software program provided by the Company.
 - **Company** (referred to as either "the Company", "We", "Us" or "Our" in this Privacy Policy) refers to IE Sokolova Marina
-- **Country/State** refers to: Armenia. The Service is globally distributed, excluding the territory of the Russian Federation.
+- **Country/State** refers to: Armenia. The Service is globally distributed.
 - **Device** means any device that can access the Service, such as a computer, a cell phone or a digital tablet.
 - **Personal Data** (or "Personal Information") is any information that relates to an identified or identifiable individual.
 
@@ -100,7 +100,7 @@ Because the App operates without user registration, the Company does not store o
 
 **Transfer and Localization of Your Data**
 
-Since the Application functions strictly without user registration, the Company does not transfer or store any personal files on external servers. **International Transfers via Third-Party SDKs:** Technical and anonymous device information (such as advertising identifiers and IP addresses) may be transferred to — and processed on — servers located outside of your country, including the United States and member states of the European Union (for global advertising and monetization networks). These international data transfers are conducted by third-party providers under their own privacy frameworks and compliance safeguards (such as Standard Contractual Clauses approved by the European Commission). The App does not intentionally operate in, target, or localize data for the Russian Federation.
+Since the Application functions strictly without user registration, the Company does not transfer or store any personal files on external servers. **International Transfers via Third-Party SDKs:** Technical and anonymous device information (such as advertising identifiers and IP addresses) may be transferred to — and processed on — servers located outside of your country, including the United States and member states of the European Union (for global advertising and monetization networks). These international data transfers are conducted by third-party providers under their own privacy frameworks and compliance safeguards (such as Standard Contractual Clauses approved by the European Commission). 
 
 **Deletion of Your Data (Your Rights)**
 
