@@ -21,7 +21,7 @@ Für die Zwecke dieser Datenschutzrichtlinie:
 - **Verbundenes Unternehmen** bedeutet ein Unternehmen, das eine Partei kontrolliert, von ihr kontrolliert wird oder unter gemeinsamer Kontrolle mit ihr steht, wobei „Kontrolle" den Besitz von 50 % oder mehr der Anteile, Eigenkapitalanteile oder anderen stimmberechtigten Wertpapiere bedeutet, die zur Wahl von Direktoren oder anderen Verwaltungsorganen berechtigen.
 - **Anwendung** bezieht sich auf Quirkulate: Gehirnakrobatik für Brainrot, das von dem Unternehmen bereitgestellte Softwareprogramm.
 - **Unternehmen** (in dieser Datenschutzrichtlinie entweder als „das Unternehmen", „Wir", „Uns" oder „Unser" bezeichnet) bezieht sich auf IE Sokolova Marina.
-- **Land/Staat** bezieht sich auf: Armenien. Der Dienst wird weltweit vertrieben, mit Ausnahme des Territoriums der Russischen Föderation.
+- **Land/Staat** bezieht sich auf: Armenien. Der Dienst wird weltweit vertrieben.
 - **Gerät** bedeutet jedes Gerät, das auf den Dienst zugreifen kann, wie z. B. ein Computer, ein Mobiltelefon oder ein digitales Tablet.
 - **Personenbezogene Daten** (oder „personenbezogene Informationen") sind alle Informationen, die sich auf eine identifizierte oder identifizierbare Einzelperson beziehen. Wir verwenden „personenbezogene Daten" und „personenbezogene Informationen" synonym, es sei denn, ein Gesetz verwendet einen bestimmten Begriff.
 - **Dienst** bezieht sich auf die Anwendung.
@@ -101,7 +101,7 @@ Da die App ohne Benutzerregistrierung funktioniert, speichert oder bewahrt das U
 
 Da die Anwendung ausschließlich ohne Benutzerregistrierung funktioniert, übermittelt oder speichert das Unternehmen keine persönlichen Dateien auf externen Servern.
 
-**Internationale Übermittlungen über SDKs von Drittanbietern:** Technische und anonyme Geräteinformationen (wie Werbekennungen und IP-Adressen) können an Server außerhalb Ihres Landes, einschließlich der Vereinigten Staaten und der Mitgliedstaaten der Europäischen Union, übermittelt und dort verarbeitet werden (für globale Werbe- und Monetarisierungsnetzwerke). Diese internationalen Datenübermittlungen werden von Drittanbietern im Rahmen ihrer eigenen Datenschutzstrukturen und Compliance-Garantien (wie den von der Europäischen Kommission genehmigten Standardvertragsklauseln) durchgeführt. Die App wird in der Russischen Föderation nicht absichtlich betrieben, zielt nicht auf diese ab und lokalisiert keine Daten für diese.
+**Internationale Übermittlungen über SDKs von Drittanbietern:** Technische und anonyme Geräteinformationen (wie Werbekennungen und IP-Adressen) können an Server außerhalb Ihres Landes, einschließlich der Vereinigten Staaten und der Mitgliedstaaten der Europäischen Union, übermittelt und dort verarbeitet werden (für globale Werbe- und Monetarisierungsnetzwerke). Diese internationalen Datenübermittlungen werden von Drittanbietern im Rahmen ihrer eigenen Datenschutzstrukturen und Compliance-Garantien (wie den von der Europäischen Kommission genehmigten Standardvertragsklauseln) durchgeführt. 
 
 **Löschung Ihrer Daten (Ihre Rechte)**
 
