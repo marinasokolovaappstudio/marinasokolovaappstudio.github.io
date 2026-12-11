@@ -21,7 +21,7 @@ Aux fins de cette Politique de Confidentialité :
 - **Affilié** désigne une entité qui contrôle, est contrôlée par ou est sous contrôle commun avec une partie, où le « contrôle » désigne la propriété de 50 % ou plus des actions, parts sociales ou autres titres donnant droit de vote pour l'élection des administrateurs ou d'une autre autorité de gestion.
 - **Application** désigne Quirkulate: Maths pour Cerveau Ramolli, le logiciel fourni par la Société.
 - **Société** (désignée par « la Société », « Nous », « Notre » ou « Nos » dans cette Politique de Confidentialité) désigne IE Sokolova Marina.
-- **Pays/État** désigne : l'Arménie. Le Service est distribué mondialement, à l'exclusion du territoire de la Fédération de Russie.
+- **Pays/État** désigne : l'Arménie. Le Service est distribué mondialement.
 - **Appareil** désigne tout appareil capable d'accéder au Service, tel qu'un ordinateur, un téléphone portable ou une tablette numérique.
 - **Données Personnelles** (ou « Informations Personnelles ») désigne toute information relative à une personne physique identifiée ou identifiable. Nous utilisons « Données Personnelles » et « Informations Personnelles » de manière interchangeable, à moins qu'une loi n'utilise un terme spécifique.
 - **Service** désigne l'Application.
@@ -101,7 +101,7 @@ _Note : Nous ne vendons, ne louons ni ne partageons jamais de données personnel
 
 Puisque l'Application fonctionne strictement sans inscription de l'utilisateur, la Société ne transfère ni ne stocke de fichiers personnels sur des serveurs externes.
 
-**Transferts Internationaux via des SDK Tiers :** Les informations techniques et anonymes de l'appareil (telles que les identifiants publicitaires et les adresses IP) peuvent être transférées vers — et traitées sur — des serveurs situés en dehors de votre pays, y compris aux États-Unis et dans les États membres de l'Union Européenne (pour les réseaux mondiaux de publicité et de monétisation). Ces transfert internationaux de données sont effectués par des fournisseurs tiers dans le cadre de leurs propres structures de confidentialité et garanties de conformité (telles que les Clauses Contractuelles Types approuvées par la Commission Européenne). L'App ne fonctionne pas intentionnellement en Fédération de Russie, ne la cible pas et ne localise pas de données pour celle-ci.
+**Transferts Internationaux via des SDK Tiers :** Les informations techniques et anonymes de l'appareil (telles que les identifiants publicitaires et les adresses IP) peuvent être transférées vers — et traitées sur — des serveurs situés en dehors de votre pays, y compris aux États-Unis et dans les États membres de l'Union Européenne (pour les réseaux mondiaux de publicité et de monétisation). Ces transfert internationaux de données sont effectués par des fournisseurs tiers dans le cadre de leurs propres structures de confidentialité et garanties de conformité (telles que les Clauses Contractuelles Types approuvées par la Commission Européenne). 
 
 **Suppression de Vos Données (Vos Droits)**
 
