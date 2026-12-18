@@ -73,6 +73,6 @@ Durch das Herunterladen, Installieren, Starten oder Nutzen der Anwendung erklär
 
 **7.1.** Diese Vereinbarung unterliegt den Gesetzen **der Republik Armenien** und wird in Übereinstimmung mit diesen ausgelegt, ohne dass Grundsätze des Kollisionsrechts Anwendung finden. Soweit nach den geltenden lokalen Verbraucherschutzgesetzen zulässig, werden alle Streitigkeiten aus dieser Vereinbarung den zuständigen Gerichten der Gerichtsbarkeit des Entwicklers in Armenien vorgelegt.
 
-**7.2.** Der Lizenzgeber behält sich das Recht vor, diese Vereinbarung nach eigenem Ermessen jederzeit zu ändern oder zu ersetzen, indem er die aktualisierte Version auf seiner Website unter [http://marinasokolovaappstudio.am/app1-calc-terms-ge](http://marinasokolovaappstudio.am/app1-calc-terms-ger) veröffentlicht. Ihre fortgesetzte Nutzung der Anwendung nach solchen Änderungen gilt als Annahme der neuen Bedingungen.
+**7.2.** Der Lizenzgeber behält sich das Recht vor, diese Vereinbarung nach eigenem Ermessen jederzeit zu ändern oder zu ersetzen, indem er die aktualisierte Version auf seiner Website unter [https://marinasokolovaappstudio.am/app1-calc-terms-ge](https://marinasokolovaappstudio.am/app1-calc-terms-ger) veröffentlicht. Ihre fortgesetzte Nutzung der Anwendung nach solchen Änderungen gilt als Annahme der neuen Bedingungen.
 
 **7.3.** Bei Fragen, Supportanfragen oder Ansprüchen bezüglich der Anwendung können Sie sich direkt per E-Mail an den Entwickler wenden unter: <support@marinasokolovaappstudio.am>
