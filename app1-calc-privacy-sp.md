@@ -140,7 +140,7 @@ No tenemos control ni asumimos ninguna responsabilidad por el contenido, las pol
 
 Podemos actualizar Nuestra Política de Privacidad de vez en cuando. Le notificaremos cualquier cambio publicando la nueva Política de Privacidad en esta página.
 
-Le notificaremos cualquier cambio actualizando la fecha de "Última actualización" en la parte superior de esta Política de Privacidad. Dado que la Aplicación opera sin registro y no recopila su dirección de correo electrónico, no podemos notificarle personalmente. Se le aconseja revisar esta Política de Privacidad periódicamente para comprobar si hay cambios. Los cambios a esta Política de Privacidad entran en vigor cuando se publican en esta [página web](http://marinasokolovaappstudio.am/app1-calc-privacy-sp).
+Le notificaremos cualquier cambio actualizando la fecha de "Última actualización" en la parte superior de esta Política de Privacidad. Dado que la Aplicación opera sin registro y no recopila su dirección de correo electrónico, no podemos notificarle personalmente. Se le aconseja revisar esta Política de Privacidad periódicamente para comprobar si hay cambios. Los cambios a esta Política de Privacidad entran en vigor cuando se publican en esta [página web](https://marinasokolovaappstudio.am/app1-calc-privacy-sp).
 
 **Contáctenos**
 
