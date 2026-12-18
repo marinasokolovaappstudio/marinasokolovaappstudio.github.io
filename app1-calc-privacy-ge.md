@@ -142,7 +142,7 @@ Wir haben keine Kontrolle über und übernehmen keine Verantwortung für die Inh
 
 Wir können Unsere Datenschutzrichtlinie von Zeit zu Zeit aktualisieren. Wir werden Sie über alle Änderungen informieren, indem Wir die neue Datenschutzrichtlinie auf dieser Seite veröffentlichen.
 
-Wir werden Sie über Änderungen informieren, indem Wir das Datum „Zuletzt aktualisiert" oben in dieser Datenschutzrichtlinie aktualisieren. Da die Anwendung ohne Registrierung betrieben wird und Ihre E-Mail-Adresse nicht erhebt, können wir Sie nicht persönlich benachrichtigen. Es wird Ihnen empfohlen, diese Datenschutzrichtlinie regelmäßig auf Änderungen zu überprüfen. Änderungen an dieser Datenschutzrichtlinie treten in Kraft, wenn sie auf dieser [Webseite](http://marinasokolovaappstudio.am/app1-calc-privacy-ge) veröffentlicht werden.
+Wir werden Sie über Änderungen informieren, indem Wir das Datum „Zuletzt aktualisiert" oben in dieser Datenschutzrichtlinie aktualisieren. Da die Anwendung ohne Registrierung betrieben wird und Ihre E-Mail-Adresse nicht erhebt, können wir Sie nicht persönlich benachrichtigen. Es wird Ihnen empfohlen, diese Datenschutzrichtlinie regelmäßig auf Änderungen zu überprüfen. Änderungen an dieser Datenschutzrichtlinie treten in Kraft, wenn sie auf dieser [Webseite](https://marinasokolovaappstudio.am/app1-calc-privacy-ge) veröffentlicht werden.
 
 **Kontaktieren Sie uns**
 
