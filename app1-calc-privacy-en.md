@@ -131,7 +131,7 @@ We have no control over and assume no responsibility for the content, privacy po
 
 We may update Our Privacy Policy from time to time. We will notify You of any changes by posting the new Privacy Policy on this page.
 
-We will notify You of any changes by updating the "Last updated" date at the top of this Privacy Policy. Since the Application operates without registration and does not collect your email address, we cannot notify you personally. You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on [this web page](http://marinasokolovaappstudio.am/app1-calc-privacy-en).
+We will notify You of any changes by updating the "Last updated" date at the top of this Privacy Policy. Since the Application operates without registration and does not collect your email address, we cannot notify you personally. You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on [this web page](https://marinasokolovaappstudio.am/app1-calc-privacy-en).
 
 **Contact Us**
 
