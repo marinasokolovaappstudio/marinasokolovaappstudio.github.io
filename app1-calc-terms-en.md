@@ -63,5 +63,5 @@ By downloading, installing, launching, or using the Application, You acknowledge
 
 7.1. This Agreement shall be governed by and construed in accordance with the laws of the Republic of Armenia, without giving effect to any principles of conflicts of law. To the extent permitted by applicable local consumer protection laws, any disputes arising out of this Agreement shall be submitted to the competent courts of the Developer's jurisdiction in Armenia.
 
-7.2. Licensor reserves the right, at its sole discretion, to modify or replace this Agreement at any time by posting the updated version on its website at: <http://marinasokolovaappstudio.am/app1-calc-terms-en>. Your continued use of the Application after such changes constitutes acceptance of the new terms.  
+7.2. Licensor reserves the right, at its sole discretion, to modify or replace this Agreement at any time by posting the updated version on its website at: <https://marinasokolovaappstudio.am/app1-calc-terms-en>. Your continued use of the Application after such changes constitutes acceptance of the new terms.  
 7.3. For any questions, support requests, or claims regarding the Application, You may contact the Developer directly via email at: **<support@marinasokolovaappstudio.am>**
