@@ -73,6 +73,6 @@ Al descargar, instalar, iniciar o utilizar la Aplicación, Usted reconoce que ha
 
 **7.1.** Este Contrato se regirá e interpretará de acuerdo con las leyes de **la República de Armenia**, sin dar efecto a ningún principio de conflicto de leyes. En la medida en que lo permitan las leyes locales aplicables de protección al consumidor, cualquier disputa que surja de este Contrato se someterá a los tribunales competentes de la jurisdicción del Desarrollador en Armenia.
 
-**7.2.** El Licenciante se reserva el derecho, a su sola discreción, de modificar o reemplazar este Contrato en cualquier momento publicando la versión actualizada en su sitio web en: <http://marinasokolovaappstudio.am/app1-calc-terms-sp>. El uso continuo de la Aplicación después de dichos cambios constituye la aceptación de los nuevos términos.
+**7.2.** El Licenciante se reserva el derecho, a su sola discreción, de modificar o reemplazar este Contrato en cualquier momento publicando la versión actualizada en su sitio web en: <https://marinasokolovaappstudio.am/app1-calc-terms-sp>. El uso continuo de la Aplicación después de dichos cambios constituye la aceptación de los nuevos términos.
 
 **7.3.** Para cualquier pregunta, solicitud de soporte o reclamo con respecto a la Aplicación, puede ponerse en contacto con el Desarrollador directamente por correo electrónico a: <support@marinasokolovaappstudio.am>
