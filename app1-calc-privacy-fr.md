@@ -142,7 +142,7 @@ Nous n'avons aucun contrôle sur le contenu, les politiques de confidentialité 
 
 Nous pouvons mettre à jour Notre Politique de Confidentialité de temps à autre. Nous Vous informerons de toute modification en publiant la nouvelle Politique de Confidentialité sur cette page.
 
-Nous Vous informerons de tout changement en mettant à jour la date de « Dernière mise à jour » en haut de cette Politique de Confidentialité. L'Application fonctionnant sans inscription et ne collectant pas votre adresse e-mail, nous ne pouvons pas vous en informer personnellement. Il Vous est conseillé de consulter régulièrement cette Politique de Confidentialité pour prendre connaissance de tout changement. Les modifications apportées à cette Politique de Confidentialité prennent effet lorsqu'elles sont publiées sur cette [page web](http://marinasokolovaappstudio.am/app1-calc-privacy-fr).
+Nous Vous informerons de tout changement en mettant à jour la date de « Dernière mise à jour » en haut de cette Politique de Confidentialité. L'Application fonctionnant sans inscription et ne collectant pas votre adresse e-mail, nous ne pouvons pas vous en informer personnellement. Il Vous est conseillé de consulter régulièrement cette Politique de Confidentialité pour prendre connaissance de tout changement. Les modifications apportées à cette Politique de Confidentialité prennent effet lorsqu'elles sont publiées sur cette [page web](https://marinasokolovaappstudio.am/app1-calc-privacy-fr).
 
 **Nous Contacter**
 
