@@ -1,60 +1,75 @@
-**PRIVACY POLICY**  
-**Last Updated:** **December 28, 2026**
+**PRIVACY POLICY**
 
-**IE Sokolova Marina** ("we," "our," or "us"), registered in the Republic of Armenia, operates the **RIP Drama** ("Bury Your Drama in 15 Seconds") mobile application (the "App"). This Privacy Policy explains how information is handled when you use our App.
+**Last Updated:** January 1, 2027
 
-**1\. Entertainment Purpose & Age Restriction (17+)**  
-RIP Drama is strictly an entertainment and gamified self-reflection app. It does not provide medical, psychological, psychiatric, or therapeutic advice, diagnosis, or treatment. You must be at least **17 years old** to download and use the App. We do not knowingly collect any information from individuals under 17.
+**IE Sokolova Marina** ("we," "our," or "us"), registered in the Republic of Armenia, operates the **RIP Drama**("Bury Your Drama in 15 Seconds") mobile application (the "App"). This Privacy Policy explains how information is handled when you use our App.
 
-**2\. No Account Registration & Local-Only Data Storage**  
+**1\. Entertainment Purpose & Age Restriction (12+ / Children's Privacy)**
+
+RIP Drama is strictly an entertainment and gamified self-reflection app. It does not provide medical, psychological, psychiatric, or therapeutic advice, diagnosis, or treatment.
+
+- **Minimum Age (12+):** You must be at least **12 years old** to download and use the App.
+- **Parental Consent for Minors:** If you are under 18 (or the age of legal majority in your jurisdiction, including under 13–16 in the EEA/UK depending on local law), you may only use the App and make in-app purchases with the permission and supervision of a parent or legal guardian, who must review and agree to this Privacy Policy and our Terms of Service on your behalf.
+- **COPPA & Children Under 13:** The App is not directed to children under the age of 13. In compliance with the U.S. Children's Online Privacy Protection Act (COPPA) and similar international laws, we do not knowingly collect, store, or transmit personal information from children under 13. Because all user-generated content is stored locally on the device and we do not operate user accounts or behavioral tracking, no personal data from minors is collected on our servers. If you are a parent or guardian and believe a child under 12 (or under 13 without required parental consent) has provided us with personal information (such as via a support email), please contact us at **<support@marinasokolovaappstudio.am>**, and we will promptly delete it.
+
+**2\. No Account Registration & Local-Only Data Storage**
+
 We do not require account registration, and we do not collect, store, or transmit your personal data (such as your name, email address, phone number, or user-generated text) to our servers.
 
 - All content you create within the App—including your buried drama entries, custom tombstone selections, gratitude treats, DopaBoo pet progress, and app preferences—is stored **exclusively locally on your device**.
 - If you delete the App or clear its storage on your device, your locally saved progress and entries will be permanently deleted.
 
-**3\. Device Permissions: Microphone and Camera**  
-Certain interactive entertainment practices in the App use your device's **Microphone** (e.g., voice release or sound-level mechanics) or **Camera** (e.g., temporary selfie-based visual effects):
+**3\. Device Permissions: Microphone and Camera**
 
-- **Real-Time Local Processing Only:** Audio input from your microphone and visual input from your camera are processed strictly in real time on your device to power the interactive visual/audio animations.
-- **No Recording, Storage, or Transmission:** We do not record, save, store, analyze for biometric identification, or transmit any audio files, voice data, photos, or video streams to our servers or any third parties. Once the specific practice ends, the temporary stream is immediately discarded from your device's memory.
-- You can revoke Microphone or Camera permissions at any time through your device's system settings.
+Interactive features may access your device's **Microphone** (for voice-release or sound-reactive mechanics) and **Camera** (for live selfie visual effects):
 
-**4\. In-App Purchases & Third-Party Services (RevenueCat)**  
-We do not display third-party advertisements and do not use third-party behavioral tracking SDKs. To process and manage auto-renewable subscriptions (Weekly, Yearly) and one-time Lifetime purchases, we use **RevenueCat** alongside Apple App Store and Google Play billing services:
+- **On-Device Live Processing:** Voice and camera feeds run solely in real time on your phone or tablet to drive visual and audio effects.
+- **Zero Storage or Sharing:** No audio clips, photos, video streams, or biometric identifiers are recorded, saved, analyzed, or sent to our servers or third parties; temporary streams clear from memory right after each activity finishes.
+- Permission for either sensor can be turned off anytime inside your device settings.
 
-- RevenueCat processes anonymous purchase tokens, random app user IDs, and transaction receipts solely to validate your VIP access and enable purchase restoration across your devices.
-- Payment details (such as credit card numbers) are handled exclusively by Apple or Google and are never accessible to us.
-- For more details, please review [RevenueCat's Privacy Policy](https://www.revenuecat.com/privacy), [Apple's Privacy Policy](https://www.apple.com/legal/privacy/), and [Google's Privacy Policy](https://policies.google.com/privacy).
+**4\. Subscriptions, Purchases & RevenueCat**
 
-**5\. Data Retention and Security**  
-We do not maintain external servers or cloud databases containing your personal information or user-generated content.
+The App includes no third-party ads or behavioral ad-tracking SDKs. Auto-renewing plans (Weekly, Yearly) and one-time Lifetime unlocks are handled via Apple App Store, Google Play, and **RevenueCat**:
 
-- **Local Retention:** All entries, virtual items, and settings remain exclusively on your device for as long as the App is installed. You may delete all local data at any time by clearing the App's data in your device settings or uninstalling the App.
-- **Billing Records:** Anonymous transaction tokens and purchase receipts processed via RevenueCat, Apple, and Google are retained only for as long as necessary to validate your active subscription or Lifetime purchase and comply with applicable financial and tax obligations.
-- **Security:** Because your creative content never leaves your device, it is protected by your device's built-in operating system security (such as device passcode, Face ID, or Touch ID).
+- RevenueCat receives randomized app user IDs, anonymous purchase tokens, and store receipts only to verify VIP status and restore purchases across devices.
+- Card and billing credentials stay strictly with Apple or Google and never reach us.
+- Review the privacy terms of RevenueCat, Apple, and Google for how they manage billing records.
 
-**6\. Your Privacy Rights (EEA, UK, and Switzerland — GDPR)**  
-If you are located in the European Economic Area (EEA), the United Kingdom, or Switzerland, you have specific rights under the General Data Protection Regulation (GDPR), including the right to access, rectify, erase, restrict, or object to the processing of your personal data, as well as the right to data portability.
+**5\. Storage Duration & Security**
 
-- **Legal Basis:** To the limited extent that anonymous technical identifiers (such as random purchase tokens) are processed to deliver your paid VIP features, our legal basis is the **performance of a contract** (providing the digital content you purchased) and our **legitimate interest** in preventing fraud and validating purchases.
-- **Exercising Your Rights:** Because we do not collect or store your personal data on our servers, we cannot access, view, or remotely delete your App entries. You can exercise your right to access or erase your App content directly on your device by viewing or deleting items inside the App or uninstalling it. For billing-related inquiries, you may contact us at **\[Insert Your Support Email\]** or manage your records directly through your Apple ID or Google Play account.
+Because we run no cloud backend or user databases, your creative entries never leave your hardware:
 
-**7\. California Privacy Rights (CCPA / CPRA)**  
-If you are a California resident, the California Consumer Privacy Act (CCPA), as amended by the California Privacy Rights Act (CPRA), provides you with specific rights regarding your personal information, including the **Right to Know**, the **Right to Delete**, the **Right to Correct**, and the **Right to Non-Discrimination** for exercising your privacy rights.
+- **Local Files:** Saved items, virtual rewards, and settings stay on your device until you clear app storage or delete the App.
+- **Transaction Logs:** Anonymous receipt records kept by Apple, Google, and RevenueCat remain only as long as needed to confirm active access and meet accounting or tax rules.
+- **Device Protection:** Your local entries rely on your operating system's built-in safeguards (passcode, Face ID, or Touch ID).
 
-- **No Sale or Sharing of Personal Information:** **IE Sokolova Marina** does **not** sell your personal information and does **not** share your personal information with third parties for cross-context behavioral advertising.
-- **Categories of Information:** We do not collect personal identifiers, geolocation data, biometric data, or user-generated content on our servers. Only anonymous purchase validation tokens are processed via Apple, Google, and RevenueCat strictly to fulfill your in-app purchases.
-- **Do Not Track:** Because our App does not track users across third-party apps or websites, we do not alter our data practices in response to "Do Not Track" signals.
+**6\. European Privacy Rights (EEA, UK & Switzerland — GDPR)**
 
-**8\. International Data Transfers**  
-We do not transfer your personal files, voice recordings, photos, or text entries across borders because they remain solely on your device. Anonymous purchase validation data processed by Apple, Google, or RevenueCat may be processed in the United States or other jurisdictions where those service providers operate, subject to their respective standard contractual clauses and data protection frameworks.
+Users in the EEA, UK, and Switzerland hold rights under GDPR to access, correct, erase, restrict, object to, or port personal data:
 
-**9\. Changes to This Privacy Policy**  
-We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date. Your continued use of the App after any changes constitutes your acceptance of the updated Privacy Policy.
+- **Lawful Basis:** Where anonymous technical tokens are processed to unlock paid VIP content, we rely on **contract performance** (delivering purchased features) and **legitimate interests** (preventing fraud and verifying receipts).
+- **Managing Data:** Since we hold no personal files on external servers, you can view or erase your entries directly inside the App or by uninstalling it. For purchase questions, email **<support@marinasokolovaappstudio.am>** or use your Apple ID / Google Play settings. _(Note: the placeholder in section 6 has been replaced with your support email.)_
 
-**10\. Contact Us**  
-If you have any questions, requests, or concerns regarding this Privacy Policy or our privacy practices, please contact us at:
+**7\. California Privacy Rights (CCPA / CPRA)**
 
-- **Data Controller / Entity:** **IE Sokolova Marina** (Republic of Armenia)
-- **Email:** **<support@marinasokolovaappstudio.am>**
-- **Policy URL:** **<https://marinasokolovaappstudio.am/app3-drama-privacy-en>**
+California residents have rights under CCPA/CPRA to know, delete, correct, and avoid discrimination when exercising privacy choices:
+
+- **No Selling or Sharing:** **IE Sokolova Marina** neither sells personal data nor shares it for cross-context behavioral ads.
+- **Data Categories:** We collect no names, location data, biometrics, or user entries on our servers—only anonymous purchase tokens processed through Apple, Google, and RevenueCat to fulfill orders.
+- **Do Not Track:** Because cross-site and cross-app tracking is not used, browser or system "Do Not Track" signals require no separate handling.
+
+**8\. Cross-Border Data Transfers**
+
+Your text entries, audio, and camera feeds never cross borders because they remain on your device. Anonymous receipt validation handled by Apple, Google, or RevenueCat may occur in the United States or other regions where those providers operate under their standard transfer safeguards.
+
+**9\. Policy Updates**
+
+We may revise this notice periodically and update the "Last Updated" date above. Continuing to use the App after revisions take effect indicates acceptance of the updated terms.
+
+**10\. Contact Details**
+
+For privacy questions or parental deletion requests, reach out to:
+
+- **Data Controller:** IE Sokolova Marina (Republic of Armenia)
+- **Email:** <support@marinasokolovaappstudio.am>
+- **URL:** <https://marinasokolovaappstudio.am/app3-drama-privacy-en>
