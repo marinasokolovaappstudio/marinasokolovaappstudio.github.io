@@ -1,6 +1,6 @@
 **Política de Privacidad**
 
-**Última actualización:** 18 de diciembre de 2026
+**Última actualización:** 1 de enero de 2027
 
 **1\. Disposiciones generales**
 
@@ -8,7 +8,7 @@ La presente Política de Privacidad (en adelante, la «Política») ha sido reda
 
 1.1. El Operador establece como objetivo principal y condición esencial para el desarrollo de su actividad el respeto de los derechos y libertades de las personas durante el tratamiento de sus datos, incluida la protección del derecho a la intimidad y a la vida privada y familiar.  
 1.2. La presente Política se aplica a toda la información que el Operador o sus proveedores de servicios externos integrados puedan obtener sobre los usuarios de la aplicación móvil **«ZenBestie: Tu guía de autocuidado diario»** (en adelante, la «Aplicación Móvil»). La versión vigente de esta Política está disponible de forma libre y gratuita en Internet en la siguiente dirección: <https://marinasokolovaappstudio.am/app2-zen-privacy-es>.  
-1.3. **Restricciones de edad:** La Aplicación Móvil está destinada a usuarios mayores de 16 años (o mayores de 13 años con el consentimiento de sus padres o tutores legales, según la legislación del país de residencia del Usuario). El Operador no recopila ni solicita deliberadamente datos personales de menores por debajo de dichos límites de edad.
+1.3. **Restricciones de edad y privacidad de menores:** La Aplicación Móvil está destinada a usuarios mayores de **12 años** (o la edad mínima exigida en el país de residencia del Usuario para utilizar servicios digitales sin consentimiento parental obligatorio, si esta fuera superior). Los usuarios de entre **12 y 17 años** (o menores de la mayoría de edad legal en su jurisdicción) solo podrán utilizar la Aplicación Móvil y realizar compras integradas con el **consentimiento y la supervisión de sus padres o tutores legales**. El Operador no recopila deliberadamente datos personales de menores de 12 años ni realiza seguimiento publicitario comportamental o publicidad dirigida para usuarios que no alcancen la edad legal de consentimiento digital aplicable (como menores de 13 años en EE. UU. según la ley COPPA, o menores de 13 a 16 años en la UE/EEE según el RGPD).
 
 **2\. Conceptos básicos utilizados en la Política**
 
@@ -75,11 +75,12 @@ La presente Política de Privacidad (en adelante, la «Política») ha sido reda
 | **Categorías de datos tratados** | **1\. Datos técnicos disociados (tratados automáticamente para el funcionamiento de la App):**  
 • Idioma y configuración regional del dispositivo móvil (para mostrar la traducción correcta de la interfaz);  
 • Versión del sistema operativo, modelo del dispositivo y versión de la Aplicación Móvil.  
-<br/>**2\. Datos publicitarios (recopilados y tratados por el SDK externo AppLovin):**  
-• Identificadores de publicidad anónimos del dispositivo móvil (Apple IDFA / Google Advertising ID);  
-• Dirección IP, país y región general del dispositivo;  
-• Datos sobre la interacción del Usuario con los anuncios dentro de la Aplicación Móvil.  
-<br/>**3\. Datos de suscripciones y compras (recopilados y tratados por el SDK externo RevenueCat):**  
+<br/>**2\. Datos publicitarios (recopilados y tratados por el SDK externo AppLovin):**
+
+- Identificadores de publicidad anónimos del dispositivo móvil (Apple IDFA / Google Advertising ID), dirección IP, país/región general y datos de interacción con los anuncios — recopilados **únicamente para usuarios adultos** que hayan otorgado su permiso a través de los avisos de privacidad del sistema (como ATT de Apple o CMP).
+- Para los usuarios menores de la edad legal de consentimiento digital (incluidos los usuarios de 12 a 15 años según la jurisdicción), los anuncios se muestran estrictamente en **modo no personalizado (contextual)**, sin recopilar identificadores de publicidad ni elaborar perfiles de comportamiento.
+
+**3\. Datos de suscripciones y compras (recopilados y tratados por el SDK externo RevenueCat):**  
 • Identificador técnico anónimo del usuario (App User ID);  
 • Historial, estado y tókenes de validación de compras integradas y suscripciones (ni el Operador ni el SDK tienen acceso a números de tarjetas de crédito ni a datos bancarios).  
 <br/>**4\. Datos locales (almacenados estrictamente en el dispositivo del Usuario y nunca transmitidos al Operador):**  
